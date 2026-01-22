@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>Simple Blog</title>
+</head>
+
+<style>
+     body {
+        background-color: snow;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        padding: auto;
+        margin: auto; 
+        max-width: 600px;   
+        }
+    
+    header{
+        text-align: center;
+        margin-bottom: 2em;
+    }
+
+    .first button{
+        display: inline;
+        background-color: lightblue;
+        border: 1px solid;
+        border-radius: 0.5em;
+        margin-bottom: 1em;
+        margin: 10px;
+        padding:0.5em 1em;
+        cursor: pointer;
+    }
+
+     .first button:hover{
+    background-color: #333;
+    color: white;
+    transition: 0.3s;}
+
+    article{
+        background-color: white;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+    }
+    
+
+
+    .button-cta button{
+        margin-top: 20px;
+        background-color: bisque;
+        border: 1px solid ;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+
+    footer{
+        text-align: center;
+        font-size: small;
+        margin-bottom: 2px;
+    }
+</style>
+<body>
+    <header>
+        <h1>Simple Blog</h1>
+        <p>By Faiz Ramdan Misbahudin</p>
+    </header>
+
+    <div class="first">
+        <button>Register</button>
+        <button>Login</button>
+    </div>
+
+    <article data-aos="zoom-in">
+        <div>
+            <p>saya suka belajar pemprograman, dan saya sudah memiliki basic bahasa. Seperti
+                Python untuk mengolah data, Logika, HTML & CSS untuk membuat sebuah website. Ini adalah Blog 
+                pertama saya.
+            </p>
+        </div>
+
+        <div class="button-cta">
+            <button>👍Like</button>
+            <button>🖇️Share</button>
+            <button>💬Comment</button>
+        </div>
+    </article>
+    <article data-aos="zoom-in">
+        <div>
+            <p>saya suka belajar pemprograman, dan saya sudah memiliki basic bahasa. Seperti
+                Python untuk mengolah data, Logika, HTML & CSS untuk membuat sebuah website. Ini adalah Blog 
+                pertama saya.
+            </p>
+        </div>
+
+        <div class="button-cta">
+            <button>👍Like</button>
+            <button>🖇️Share</button>
+            <button>💬Comment</button>
+        </div>
+    </article>
+    <article data-aos="zoom-in">
+        <div>
+            <p>saya suka belajar pemprograman, dan saya sudah memiliki basic bahasa. Seperti
+                Python untuk mengolah data, Logika, HTML & CSS untuk membuat sebuah website. Ini adalah Blog 
+                pertama saya.
+            </p>
+        </div>
+
+        <div class="button-cta">
+            <button>👍Like</button>
+            <button>🖇️Share</button>
+            <button>💬Comment</button>
+        </div>
+    </article>
+    <article data-aos="zoom-in">
+        <div>
+            <p>saya suka belajar pemprograman, dan saya sudah memiliki basic bahasa. Seperti
+                Python untuk mengolah data, Logika, HTML & CSS untuk membuat sebuah website. Ini adalah Blog 
+                pertama saya.
+            </p>
+        </div>
+
+        <div class="button-cta">
+            <button>👍Like</button>
+            <button>🖇️Share</button>
+            <button>💬Comment</button>
+        </div>
+    </article>
+
+    <footer>
+        faizmisbahudin@gmail.com
+    </footer>
+
+     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script>
+            AOS.init({
+                duration:1000, //durasi animasi dalam ms (1 detik)
+                once: true  //animasi hanya sekali saat scrool
+            })
+        </script>
+</body>
+</html>
